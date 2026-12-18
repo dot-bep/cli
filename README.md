@@ -1,6 +1,6 @@
 # @dotbep/cli
 
-Scaffold and manage a runtime project for a [dotbep](https://github.com/HoyosJuan/dotbep) BEP. The runtime declares handlers and custom lens components that give your BEP dynamic behavior on the [platform](app.dotbep.com).
+Scaffold and manage a runtime project for a [dotbep](https://github.com/dot-bep/core) BEP. The runtime declares handlers and custom lens components that give your BEP dynamic behavior on the [platform](https://app.dotbep.com).
 
 ## Scaffold a new runtime
 
